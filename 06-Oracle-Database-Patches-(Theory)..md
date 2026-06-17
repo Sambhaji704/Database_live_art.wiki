@@ -94,6 +94,8 @@ A bug is a defect or error in Oracle software that causes the database, listener
 
 ****Oracle RAC enables multiple database instances running on different servers to work together as a single database for high availability and scalability.****
 
+<img width="1565" height="762" alt="Screenshot 2026-06-17 184953" src="https://github.com/user-attachments/assets/9c5cb53a-f4a7-44ae-9d8d-a483a262516c" />
+
 
 
 
